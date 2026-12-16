@@ -30,8 +30,8 @@ from src.listem3u import \
 # initial directory
 CWD = os.getcwd()
 REPERTOIRE = os.path.join(CWD, "automation")
-FICCTRL = os.path.join(REPERTOIRE,"000-liste-30-11-2026_ctrl.m3u")
-NBRFICMP3 = 1443
+FICCTRL = os.path.join(REPERTOIRE,"000-liste-16-12-2026_ctrl.m3u")
+NBRFICMP3 = 1455
 
 
 # turns all warnings into errors for this module
